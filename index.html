@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Parva Mehta — Portfolio</title>
+<style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{background:#0f0f0f;color:#f5f5f5;font-family:"Inter",system-ui,sans-serif;line-height:1.6;min-height:100vh}
+    
+    a{color:#6366f1;text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:780px;margin:0 auto;padding:60px 28px}
+    .hero{margin-bottom:56px;}
+    .hero h1{font-family:"Inter",system-ui,sans-serif;font-size:52px;font-weight:700;line-height:1;margin-bottom:10px}
+    .hero .role{font-size:18px;color:#888;margin-bottom:6px}
+    .hero .loc{font-size:14px;color:#888;margin-bottom:20px}
+    .links a{font-size:13px;color:#6366f1;margin-right:20px;padding:5px 0;border-bottom:1px solid transparent}
+    .links a:hover{border-bottom-color:#6366f1;text-decoration:none}
+    section{margin-bottom:48px}
+    .sec-label{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#6366f1;margin-bottom:20px}
+    .bio{font-size:16px;line-height:1.8;color:#888;max-width:600px}
+    .skill-wrap{display:flex;flex-wrap:wrap;gap:4px}
+    .exp-list{border-top:1px solid #2a2a2a}
+    .proj-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    @media(max-width:600px){.proj-grid{grid-template-columns:1fr}}
+    .stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:48px}
+    .stat{background:#1a1a1a;border:1px solid #2a2a2a;border-radius:10px;padding:20px;position:relative;overflow:hidden}
+    .stat-num{font-size:32px;font-weight:700;color:#6366f1;font-family:"Inter",system-ui,sans-serif}
+    .stat-lbl{font-size:12px;color:#888;margin-top:4px}
+    footer{padding-top:32px;border-top:1px solid #2a2a2a;font-size:12px;color:#888;text-align:right}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      <h1>Parva Mehta</h1>
+      <div class="role">Full-Stack Engineer & Security Developer</div>
+      <div class="loc">📍 Boston, MA</div>
+      <div class="links">
+        <a href="mailto:mehta.parv@northeastern.edu">mehta.parv@northeastern.edu</a>
+        <a href="https://linkedin.com/in/parva-mehta" target="_blank">LinkedIn</a>
+        <a href="https://github.com/Parvamehta123-creator" target="_blank">GitHub</a>
+      </div>
+    </div>
+
+    <div class="stat-row">
+    <div class="stat"><div class="stat-num">4+</div><div class="stat-lbl">Years experience</div></div>
+    <div class="stat"><div class="stat-num">200+</div><div class="stat-lbl">CI/CD pipelines secured</div></div>
+    <div class="stat"><div class="stat-num">85%</div><div class="stat-lbl">Vulnerability closure rate</div></div>
+  </div>
+
+    <section><div class="sec-label">About</div><p class="bio">Engineer with 4+ years building secure, scalable full-stack applications. Experienced in Python, Java, JavaScript, and cloud infrastructure. Currently completing my M.S. in Information Systems at Northeastern.</p></section>
+    <section><div class="sec-label">Skills</div><div class="skill-wrap"><span style="display:inline-block;padding:4px 12px;margin:3px;border-radius:20px;font-size:13px;background:rgba(255,255,255,.07);color:#ccc">React</span><span style="display:inline-block;padding:4px 12px;margin:3px;border-radius:20px;font-size:13px;background:rgba(255,255,255,.07);color:#ccc">Node.js</span><span style="display:inline-block;padding:4px 12px;margin:3px;border-radius:20px;font-size:13px;background:rgba(255,255,255,.07);color:#ccc">Python</span><span style="display:inline-block;padding:4px 12px;margin:3px;border-radius:20px;font-size:13px;background:rgba(255,255,255,.07);color:#ccc">Java</span><span style="display:inline-block;padding:4px 12px;margin:3px;border-radius:20px;font-size:13px;background:rgba(255,255,255,.07);color:#ccc">TypeScript</span><span style="display:inline-block;padding:4px 12px;margin:3px;border-radius:20px;font-size:13px;background:rgba(255,255,255,.07);color:#ccc">PostgreSQL</span><span style="display:inline-block;padding:4px 12px;margin:3px;border-radius:20px;font-size:13px;background:rgba(255,255,255,.07);color:#ccc">MongoDB</span><span style="display:inline-block;padding:4px 12px;margin:3px;border-radius:20px;font-size:13px;background:rgba(255,255,255,.07);color:#ccc">AWS</span><span style="display:inline-block;padding:4px 12px;margin:3px;border-radius:20px;font-size:13px;background:rgba(255,255,255,.07);color:#ccc">Docker</span><span style="display:inline-block;padding:4px 12px;margin:3px;border-radius:20px;font-size:13px;background:rgba(255,255,255,.07);color:#ccc">REST APIs</span><span style="display:inline-block;padding:4px 12px;margin:3px;border-radius:20px;font-size:13px;background:rgba(255,255,255,.07);color:#ccc">CI/CD</span><span style="display:inline-block;padding:4px 12px;margin:3px;border-radius:20px;font-size:13px;background:rgba(255,255,255,.07);color:#ccc">HIPAA</span></div></section>
+    <section><div class="sec-label">Experience</div><div class="exp-list"><div style="display:flex;justify-content:space-between;align-items:baseline;padding:10px 0;border-bottom:1px solid rgba(128,128,128,.15)">
+      <div><div style="font-weight:600;font-size:15px">Cybersecurity Intern</div><div style="font-size:13px;opacity:.6;margin-top:2px">KONE Americas</div></div>
+      <div style="font-size:12px;opacity:.5;white-space:nowrap;margin-left:12px">May–Dec 2025</div></div><div style="display:flex;justify-content:space-between;align-items:baseline;padding:10px 0;border-bottom:1px solid rgba(128,128,128,.15)">
+      <div><div style="font-weight:600;font-size:15px">Senior Security Analyst</div><div style="font-size:13px;opacity:.6;margin-top:2px">HCL Technologies</div></div>
+      <div style="font-size:12px;opacity:.5;white-space:nowrap;margin-left:12px">2021–2024</div></div></div></section>
+    <section><div class="sec-label">Projects</div><div class="proj-grid"><a href="https://github.com/Parvamehta123-creator" target="_blank" style="display:block;text-decoration:none;padding:16px 20px;background:#1a1a1a;border:1px solid #2a2a2a;border-radius:10px">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+        <span style="font-weight:600;font-size:15px;color:#f5f5f5">SkillPort</span>
+        <span style="font-size:18px;color:#6366f1">↗</span>
+      </div>
+      <p style="font-size:13px;color:#888;line-height:1.6;margin:0">MERN skill-sharing platform with JWT & RBAC</p>
+    </a><a href="https://github.com/Parvamehta123-creator" target="_blank" style="display:block;text-decoration:none;padding:16px 20px;background:#1a1a1a;border:1px solid #2a2a2a;border-radius:10px">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+        <span style="font-weight:600;font-size:15px;color:#f5f5f5">Drug Dev System</span>
+        <span style="font-size:18px;color:#6366f1">↗</span>
+      </div>
+      <p style="font-size:13px;color:#888;line-height:1.6;margin:0">Java + PostgreSQL lifecycle platform</p>
+    </a></div></section>
+
+    <footer>
+      <a href="mailto:mehta.parv@northeastern.edu">Get in touch →</a>
+    </footer>
+  </div></body>
+</html>
